@@ -121,7 +121,3 @@ In my case $Home is not in my environment, and I really don't feel like adding i
 
 Keep in mind that the token that your .kube/config is only good for I think 4 hours.  So redo the process when you can no longer log in.
 
-
-
-## Lizzy's Secret:
-![image](https://github.com/BU-CLOUD-S20/Medical-Compute-using-ChRIS-on-the-MOC-PowerPC-and-x86_64-GPU-usage-and-benchmarking/blob/master/Mass%20Open%20Cloud%20Notes/createSecret.png)
